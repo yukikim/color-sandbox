@@ -73,7 +73,8 @@ const links = [
     let isToggled = false;
     const navbar = document.querySelector("#nav") as HTMLElement;
     const menuBtn = document.querySelector("#hamburger") as HTMLButtonElement;
-    const links = [...navbar.querySelector("#links-group").children] as HTMLAnchorElement[];
+    const linksGroup = navbar?.querySelector("#links-group");
+    const links = linksGroup ? [...linksGroup.children] as HTMLAnchorElement[] : [];
 
     function toggleNavlinks() {
         if (isToggled) {
