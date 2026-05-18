@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+
+    --color-primary: #87bcde;
+    --color-secondary: #4b697d;
+    --color-tertiary: #1f303c;
+    --color-background: #b9b8c4;
+    --color-accent: #bd2727;
+
+    --color-on-primary: #344753;
+    --color-on-secondary: #cdccda;
+    --color-on-tertiary: #8c92af;
+    --color-on-background: #1f303c;
+    --color-on-accent: #1f303c;
+
+    --color-error: #f85d03;
+    --color-on-error: #8c8c8c;
+
+}

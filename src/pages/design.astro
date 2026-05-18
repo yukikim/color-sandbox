@@ -1,0 +1,24 @@
+---
+import Stats from '../components/Stats.astro';
+import Features from '../components/Features.astro';
+import DesignSample from '../components/designSample.astro';
+import HeroSection from '../components/HeroSection.astro';
+import Layout from '../layouts/Layout.astro';
+import Testimonials from '../components/Testimonials.astro';
+import CallToAction from '../components/CallToAction.astro';
+import Blog from '../components/Blog.astro';
+import "./../my_design.css"
+---
+
+<Layout title="Welcome to Astrolus.">
+	<main class="space-y-40 mb-40">
+		<HeroSection/>
+		<DesignSample/>
+		<Features />
+		<h1>Test</h1>
+		<Stats/>
+		<Testimonials/>
+		<CallToAction/>
+		<Blog/>
+	</main>
+</Layout>
